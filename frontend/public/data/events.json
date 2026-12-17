@@ -1,45 +1,10 @@
 [
   {
-    "id": "cafe-mustache-2026-12-14-chipperri-dj-esdii",
+    "id": "cafe-mustache-2026-12-15-sip-drazek-fuscaldo",
     "venue_id": "cafe-mustache",
     "venue_name": "Cafe Mustache",
-    "title": "chipperri, DJ ESDII",
-    "description": "presented by Collectivenergy Crew",
-    "date": "2026-12-14",
-    "time_start": null,
-    "time_end": null,
-    "timezone": "America/Chicago",
-    "type": "dj",
-    "price": null,
-    "tags": [
-      "music",
-      "dj"
-    ],
-    "source_url": "https://cafemustache.com",
-    "scraped_at": "2026-12-16T09:07:51Z"
-  },
-  {
-    "id": "whistler-2026-12-15-it-s-late-book-launch",
-    "venue_id": "whistler",
-    "venue_name": "The Whistler",
-    "title": "\"It's Late\" - Book Launch",
-    "description": "Chicago Book Launch, featuring Colin Drohan and others",
-    "date": "2026-12-15",
-    "time_start": null,
-    "time_end": null,
-    "timezone": "America/Chicago",
-    "type": "literary",
-    "price": null,
-    "tags": [],
-    "source_url": "https://whistlerchicago.com/events/itslatebooklaunch-wgarf",
-    "scraped_at": "2026-12-16T09:08:52Z"
-  },
-  {
-    "id": "cafe-mustache-2026-12-15-sip-drazek-fuscaldo-feat-michael-zerang",
-    "venue_id": "cafe-mustache",
-    "venue_name": "Cafe Mustache",
-    "title": "SiP, Drazek/Fuscaldo (feat. Michael Zerang)",
-    "description": null,
+    "title": "SiP, Drazek/Fuscaldo",
+    "description": "feat. Michael Zerang",
     "date": "2026-12-15",
     "time_start": null,
     "time_end": null,
@@ -50,7 +15,7 @@
       "music"
     ],
     "source_url": "https://cafemustache.com",
-    "scraped_at": "2026-12-16T09:07:51Z"
+    "scraped_at": "2026-12-17T01:20:04Z"
   },
   {
     "id": "coles-2026-12-16-comedy-open-mic",
@@ -65,11 +30,10 @@
     "type": "comedy",
     "price": "free",
     "tags": [
-      "open mic",
-      "comedy"
+      "21+"
     ],
     "source_url": "https://colesbarchicago.com/shows/comedy-open-mic-december-16-2026-717994",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "owl-2026-12-16-omni-direct-with-dj-mukqs",
@@ -92,23 +56,25 @@
     "venue_id": "whistler",
     "venue_name": "The Whistler",
     "title": "Relax Attack Jazz Series: SYNTHS GUARALDI TRIO",
-    "description": "Relax Attack: Synths Guaraldi Trio",
+    "description": null,
     "date": "2026-12-16",
     "time_start": null,
     "time_end": null,
     "timezone": "America/Chicago",
     "type": "music",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Wednesday"
+    ],
     "source_url": "https://whistlerchicago.com/events/relax-attack-synths-guaraldi-trio-dec26",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
-    "id": "cafe-mustache-2026-12-16-wax-on-feat-frau-jeszke-moana-haggard-jean-scott-scott-tomlin-mike-rytie-glenn-russell-fiendish-thingys",
+    "id": "cafe-mustache-2026-12-16-wax-on",
     "venue_id": "cafe-mustache",
     "venue_name": "Cafe Mustache",
-    "title": "Wax On! (feat. Frau Jeszke, Moana Haggard, Jean Scott, Scott Tomlin, Mike Rytie, Glenn Russell, Fiendish Thingys)",
-    "description": null,
+    "title": "Wax On!",
+    "description": "feat. Frau Jeszke, Moana Haggard, Jean Scott, Scott Tomlin, Mike Rytie, Glenn Russell, Fiendish Thingys",
     "date": "2026-12-16",
     "time_start": null,
     "time_end": null,
@@ -119,7 +85,7 @@
       "music"
     ],
     "source_url": "https://cafemustache.com",
-    "scraped_at": "2026-12-16T09:07:51Z"
+    "scraped_at": "2026-12-17T01:20:04Z"
   },
   {
     "id": "coles-2026-12-17-downside-salesman-fjord-taurus-peter-hunt-and-the-great-outdoors",
@@ -134,10 +100,10 @@
     "type": "music",
     "price": "$15.77",
     "tags": [
-      "live music"
+      "21+"
     ],
     "source_url": "https://colesbarchicago.com/shows/downside-salesman-fjord-taurus-peter-hunt-and-the-great-outdoors-december-17-2026-792876",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "owl-2026-12-17-country-night",
@@ -167,9 +133,11 @@
     "timezone": "America/Chicago",
     "type": "dj",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Thursday"
+    ],
     "source_url": "https://whistlerchicago.com/events/brinka-brinka-11-19-h5rp2-f9g48",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
     "id": "cafe-mustache-2026-12-17-not-a-chess-club",
@@ -183,9 +151,11 @@
     "timezone": "America/Chicago",
     "type": "other",
     "price": null,
-    "tags": [],
+    "tags": [
+      "music"
+    ],
     "source_url": "https://cafemustache.com",
-    "scraped_at": "2026-12-16T09:07:51Z"
+    "scraped_at": "2026-12-17T01:20:04Z"
   },
   {
     "id": "cafe-mustache-2026-12-18-friday-karaoke",
@@ -199,11 +169,9 @@
     "timezone": "America/Chicago",
     "type": "karaoke",
     "price": null,
-    "tags": [
-      "karaoke"
-    ],
+    "tags": [],
     "source_url": "https://cafemustache.com",
-    "scraped_at": "2026-12-16T09:07:51Z"
+    "scraped_at": "2026-12-17T01:20:04Z"
   },
   {
     "id": "coles-2026-12-18-cumbia-posada-ft-dj-latosa-fachoso-dj-soli",
@@ -218,11 +186,11 @@
     "type": "music",
     "price": "$15.77",
     "tags": [
-      "live music",
-      "dj"
+      "21+",
+      "DJ"
     ],
     "source_url": "https://colesbarchicago.com/shows/cumbia-posada-ft-dj-latosa-fachoso-dj-soli-december-18-2026-801706",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "owl-2026-12-18-open-world-dj-set-with-hima-ji",
@@ -245,23 +213,25 @@
     "venue_id": "whistler",
     "venue_name": "The Whistler",
     "title": "Buen Viaje (December 2026 Edition)",
-    "description": "Chicago DJ duo Buen Viaje will be spinning sounds ranging from dreamy, laid-back balearic to transcendent underground house",
+    "description": "Chicago DJ duo Buen Viaje will be spinning sounds ranging from dreamy, laid-back balearic to transcendent underground house.",
     "date": "2026-12-18",
     "time_start": null,
     "time_end": null,
     "timezone": "America/Chicago",
     "type": "dj",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Friday"
+    ],
     "source_url": "https://whistlerchicago.com/events/buen-viaje-sept-2026-793pr-e7y47",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
-    "id": "cafe-mustache-2026-12-18-not-so-silent-night-feat-triplets-of-gonzo-xonni-nik-nik-fever",
+    "id": "cafe-mustache-2026-12-18-not-so-silent-night",
     "venue_id": "cafe-mustache",
     "venue_name": "Cafe Mustache",
-    "title": "Not So Silent Night (feat. Triplets of Gonzo, Xonni, Nik Nik Fever)",
-    "description": null,
+    "title": "Not So Silent Night",
+    "description": "feat. Triplets of Gonzo, Xonni, Nik Nik Fever",
     "date": "2026-12-18",
     "time_start": null,
     "time_end": null,
@@ -272,7 +242,7 @@
       "music"
     ],
     "source_url": "https://cafemustache.com",
-    "scraped_at": "2026-12-16T09:07:51Z"
+    "scraped_at": "2026-12-17T01:20:04Z"
   },
   {
     "id": "cafe-mustache-2026-12-19-saturday-karaoke",
@@ -286,11 +256,9 @@
     "timezone": "America/Chicago",
     "type": "karaoke",
     "price": null,
-    "tags": [
-      "karaoke"
-    ],
+    "tags": [],
     "source_url": "https://cafemustache.com",
-    "scraped_at": "2026-12-16T09:07:51Z"
+    "scraped_at": "2026-12-17T01:20:04Z"
   },
   {
     "id": "coles-2026-12-19-brain-sex-sabina-feeder-rat",
@@ -305,10 +273,10 @@
     "type": "music",
     "price": "$15.77",
     "tags": [
-      "live music"
+      "21+"
     ],
     "source_url": "https://colesbarchicago.com/shows/brain-sex-sabina-feeder-rat-december-19-2026-814074",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "owl-2026-12-19-sean-tanktop",
@@ -338,16 +306,18 @@
     "timezone": "America/Chicago",
     "type": "dj",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Friday"
+    ],
     "source_url": "https://whistlerchicago.com/events/johnsimmons-oct-2026-5drag",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
-    "id": "cafe-mustache-2026-12-19-open-decks-w-brendan-you",
+    "id": "cafe-mustache-2026-12-19-open-decks",
     "venue_id": "cafe-mustache",
     "venue_name": "Cafe Mustache",
-    "title": "Open Decks (w/ Brendan & You!)",
-    "description": null,
+    "title": "Open Decks",
+    "description": "w/ Brendan & You!",
     "date": "2026-12-19",
     "time_start": null,
     "time_end": null,
@@ -355,29 +325,29 @@
     "type": "dj",
     "price": null,
     "tags": [
+      "music",
       "dj"
     ],
     "source_url": "https://cafemustache.com",
-    "scraped_at": "2026-12-16T09:07:51Z"
+    "scraped_at": "2026-12-17T01:20:04Z"
   },
   {
-    "id": "cafe-mustache-2026-12-20-sunday-brunch-w-dj-jivan-ivan",
+    "id": "cafe-mustache-2026-12-20-sunday-brunch",
     "venue_id": "cafe-mustache",
     "venue_name": "Cafe Mustache",
-    "title": "Sunday Brunch (w/ DJ Jivan Ivan)",
-    "description": null,
+    "title": "Sunday Brunch",
+    "description": "w/ DJ Jivan Ivan",
     "date": "2026-12-20",
     "time_start": "12:00",
     "time_end": "16:00",
     "timezone": "America/Chicago",
-    "type": "dj",
+    "type": "other",
     "price": null,
     "tags": [
-      "dj",
-      "brunch"
+      "music"
     ],
     "source_url": "https://cafemustache.com",
-    "scraped_at": "2026-12-16T09:07:51Z"
+    "scraped_at": "2026-12-17T01:20:04Z"
   },
   {
     "id": "coles-2026-12-20-kill-santa-a-christmas-variety-show",
@@ -392,10 +362,10 @@
     "type": "other",
     "price": "$15",
     "tags": [
-      "variety show"
+      "21+"
     ],
     "source_url": "https://colesbarchicago.com/shows/kill-santa-a-christmas-variety-show-december-20-2026-812156",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "cafe-mustache-2026-12-20-sunday-karaoke",
@@ -409,11 +379,9 @@
     "timezone": "America/Chicago",
     "type": "karaoke",
     "price": null,
-    "tags": [
-      "karaoke"
-    ],
+    "tags": [],
     "source_url": "https://cafemustache.com",
-    "scraped_at": "2026-12-16T09:07:51Z"
+    "scraped_at": "2026-12-17T01:20:04Z"
   },
   {
     "id": "owl-2026-12-20-the-switch-up-with-djs-esteban-la-groue-danny-dan",
@@ -457,11 +425,13 @@
     "time_start": null,
     "time_end": null,
     "timezone": "America/Chicago",
-    "type": "other",
+    "type": "dj",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Sunday"
+    ],
     "source_url": "https://whistlerchicago.com/events/the-sugar-foot-dh7n7",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
     "id": "coles-2026-12-21-cole-s-bar-jam-session",
@@ -476,27 +446,28 @@
     "type": "music",
     "price": "free",
     "tags": [
-      "jam session",
-      "live music"
+      "21+"
     ],
     "source_url": "https://colesbarchicago.com/shows/cole-s-bar-jam-session-december-21-2026-817208",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "whistler-2026-12-22-relax-attack-jazz-series-the-riley-martin-trio",
     "venue_id": "whistler",
     "venue_name": "The Whistler",
     "title": "Relax Attack Jazz Series: The Riley Martin Trio",
-    "description": "The Riley Martin Trio",
+    "description": null,
     "date": "2026-12-22",
     "time_start": null,
     "time_end": null,
     "timezone": "America/Chicago",
     "type": "music",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Tuesday"
+    ],
     "source_url": "https://whistlerchicago.com/events/relax-attack-the-riley-martin-trio",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
     "id": "coles-2026-12-23-comedy-open-mic",
@@ -511,11 +482,10 @@
     "type": "comedy",
     "price": "free",
     "tags": [
-      "open mic",
-      "comedy"
+      "21+"
     ],
     "source_url": "https://colesbarchicago.com/shows/comedy-open-mic-december-23-2026-717980",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "whistler-2026-12-23-a-night-with-dj-mochi",
@@ -529,9 +499,11 @@
     "timezone": "America/Chicago",
     "type": "dj",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Wednesday"
+    ],
     "source_url": "https://whistlerchicago.com/events/club-s-t-blkwednov-2026-rdnt3-hazt9",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
     "id": "owl-2026-12-24-omni-direct-with-dj-mukqs",
@@ -578,10 +550,10 @@
     "type": "music",
     "price": "$15.77",
     "tags": [
-      "live music"
+      "21+"
     ],
     "source_url": "https://colesbarchicago.com/shows/rotundos-mano-a-mano-maldita-sea-detonate-december-26-2026-814078",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "owl-2026-12-26-christmas",
@@ -609,11 +581,13 @@
     "time_start": null,
     "time_end": null,
     "timezone": "America/Chicago",
-    "type": "music",
+    "type": "dj",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Saturday"
+    ],
     "source_url": "https://whistlerchicago.com/events/heavyweight-soul-feb2-anxph",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
     "id": "owl-2026-12-27-the-switch-up-with-djs-esteban-la-groue-danny-dan",
@@ -643,9 +617,11 @@
     "timezone": "America/Chicago",
     "type": "other",
     "price": "free",
-    "tags": [],
+    "tags": [
+      "21+"
+    ],
     "source_url": "https://colesbarchicago.com/shows/missspoken-december-28-2026-691261",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "whistler-2026-12-29-wool-moon",
@@ -659,9 +635,11 @@
     "timezone": "America/Chicago",
     "type": "literary",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Tuesday"
+    ],
     "source_url": "https://whistlerchicago.com/events/woolmoon-wgarf-e9lgb",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
     "id": "coles-2026-12-30-comedy-open-mic",
@@ -676,27 +654,28 @@
     "type": "comedy",
     "price": null,
     "tags": [
-      "open mic",
-      "comedy"
+      "21+"
     ],
     "source_url": "https://colesbarchicago.com/shows/comedy-open-mic-december-30-2026-717979",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "whistler-2026-12-30-you-me-them-everybody",
     "venue_id": "whistler",
     "venue_name": "The Whistler",
     "title": "YOU, ME, THEM, EVERYBODY",
-    "description": "It's Late Chicago Book Launch, featuring Colin Drohan and others",
+    "description": "It's Late Chicago Book Launch, featuring Colin Drohan and others.",
     "date": "2026-12-30",
     "time_start": null,
     "time_end": null,
     "timezone": "America/Chicago",
     "type": "literary",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Wednesday"
+    ],
     "source_url": "https://whistlerchicago.com/events/itslatebooklaunch-wgarf-wejn9",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
     "id": "owl-2026-12-31-omni-direct-with-dj-mukqs",
@@ -727,10 +706,10 @@
     "type": "other",
     "price": "free",
     "tags": [
-      "party"
+      "21+"
     ],
     "source_url": "https://colesbarchicago.com/shows/new-year-s-eve-party-december-31-2026-814080",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "whistler-2026-12-31-club-s-t-presents",
@@ -742,11 +721,13 @@
     "time_start": null,
     "time_end": null,
     "timezone": "America/Chicago",
-    "type": "other",
+    "type": "dj",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Thursday"
+    ],
     "source_url": "https://whistlerchicago.com/events/club-shit-nye-2026",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
     "id": "coles-2027-01-01-privilege-of-the-manafariac-the-birthing-featuring-nefariac-bobby-conn-monica-bou-bou-and-dj-ethan-d-ercole",
@@ -761,11 +742,11 @@
     "type": "music",
     "price": "$12.68",
     "tags": [
-      "live music",
-      "dj"
+      "21+",
+      "DJ"
     ],
     "source_url": "https://colesbarchicago.com/shows/privilege-of-the-manafariac-the-birthing-featuring-nefariac-bobby-conn-monica-bou-bou-and-dj-ethan-d-ercole-january-01-2027-801634",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "coles-2027-01-02-mortlach-great-northern-diver-alkalith",
@@ -780,10 +761,10 @@
     "type": "music",
     "price": "free",
     "tags": [
-      "live music"
+      "21+"
     ],
     "source_url": "https://colesbarchicago.com/shows/mortlach-great-northern-diver-alkalith-january-02-2027-801526",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "whistler-2027-01-05-relax-attack-jazz-series-the-whistler-jam-january",
@@ -797,25 +778,29 @@
     "timezone": "America/Chicago",
     "type": "music",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Tuesday"
+    ],
     "source_url": "https://whistlerchicago.com/events/relax-attack-whisjam-dec26-dga2b",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
     "id": "whistler-2027-01-06-neon-night-mic",
     "venue_id": "whistler",
     "venue_name": "The Whistler",
     "title": "Neon Night Mic",
-    "description": "Poetry and prose readings hosted by [neonpajamas]",
+    "description": "Poetry and prose readings hosted by [neonpajamas].",
     "date": "2027-01-06",
     "time_start": null,
     "time_end": null,
     "timezone": "America/Chicago",
     "type": "literary",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Wednesday"
+    ],
     "source_url": "https://whistlerchicago.com/events/neon-nights-january-4s3st",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
     "id": "coles-2027-01-07-blind-adam-album-release-ft-carnivore-mommy-sweet-thorns",
@@ -830,11 +815,10 @@
     "type": "music",
     "price": "$15.77",
     "tags": [
-      "live music",
-      "album release"
+      "21+"
     ],
     "source_url": "https://colesbarchicago.com/shows/blind-adam-album-release-ft-carnivore-mommy-sweet-thorns-january-07-2027-814083",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "coles-2027-01-08-privilege-of-the-manafariac-crawling-featuring-nefariac-rin-peisert-and-dj-weasel-walter",
@@ -849,11 +833,11 @@
     "type": "music",
     "price": "$12.68",
     "tags": [
-      "live music",
-      "dj"
+      "21+",
+      "DJ"
     ],
     "source_url": "https://colesbarchicago.com/shows/privilege-of-the-manafariac-crawling-featuring-nefariac-rin-peisert-and-dj-weasel-walter-january-08-2027-805908",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "coles-2027-01-09-junedoom-final-show-ft-anne-helen-wells-spring-ephemeral",
@@ -868,10 +852,10 @@
     "type": "music",
     "price": "$15.77",
     "tags": [
-      "live music"
+      "21+"
     ],
     "source_url": "https://colesbarchicago.com/shows/junedoom-final-show-ft-anne-helen-wells-spring-ephemeral-january-09-2027-801680",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "coles-2027-01-10-holy-joke-crewneck-damager",
@@ -886,10 +870,10 @@
     "type": "music",
     "price": "$15.77",
     "tags": [
-      "live music"
+      "21+"
     ],
     "source_url": "https://colesbarchicago.com/shows/holy-joke-crewneck-damager-january-10-2027-801704",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "coles-2027-01-12-mai6fab-sleeper-muscle-le-probl-me",
@@ -904,10 +888,10 @@
     "type": "music",
     "price": "$15.77",
     "tags": [
-      "live music"
+      "21+"
     ],
     "source_url": "https://colesbarchicago.com/shows/mai6fab-sleeper-muscle-le-probleme-january-12-2027-801683",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "whistler-2027-01-12-relax-attack-jazz-series-rhizal",
@@ -921,9 +905,11 @@
     "timezone": "America/Chicago",
     "type": "music",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Tuesday"
+    ],
     "source_url": "https://whistlerchicago.com/events/relax-attack-whisjam-dec26-dga2b-wb4ag",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
     "id": "whistler-2027-01-13-relax-attack-jazz-series-the-jeff-sherfey-quartet",
@@ -937,9 +923,11 @@
     "timezone": "America/Chicago",
     "type": "music",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Wednesday"
+    ],
     "source_url": "https://whistlerchicago.com/events/relax-attack-whisjam-dec26-3pry9-t6gxy-lzsjy",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
     "id": "coles-2027-01-15-privilege-of-the-manafariac-dance-of-evil-featuring-nefariac-packmember-angel-and-dj-dustin-drase",
@@ -954,11 +942,11 @@
     "type": "music",
     "price": "$12.68",
     "tags": [
-      "live music",
-      "dj"
+      "21+",
+      "DJ"
     ],
     "source_url": "https://colesbarchicago.com/shows/privilege-of-the-manafariac-dance-of-evil-featuring-nefariac-packmember-angel-and-dj-dustin-drase-january-15-2027-805933",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "coles-2027-01-16-jfk-healthworld-album-release",
@@ -973,27 +961,28 @@
     "type": "music",
     "price": "$15.77",
     "tags": [
-      "live music",
-      "album release"
+      "21+"
     ],
     "source_url": "https://colesbarchicago.com/shows/jfk-healthworld-album-release-january-16-2027-814090",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "whistler-2027-01-16-the-ground-is-uneven-issue-4-launch",
     "venue_id": "whistler",
     "venue_name": "The Whistler",
     "title": "The Ground Is Uneven - Issue #4 Launch",
-    "description": "The Ground Is Uneven is an arts and literary magazine founded by Adam Kaz in 2019",
+    "description": "The Ground Is Uneven is an arts and literary magazine founded by Adam Kaz in 2019.",
     "date": "2027-01-16",
     "time_start": null,
     "time_end": null,
     "timezone": "America/Chicago",
     "type": "literary",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Saturday"
+    ],
     "source_url": "https://whistlerchicago.com/events/thegroundisuneven-rfggj-kphjw",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
     "id": "coles-2027-01-19-marc-joseph-the-palm-electric-rat-johnson-sweets",
@@ -1008,10 +997,10 @@
     "type": "music",
     "price": "$15.77",
     "tags": [
-      "live music"
+      "21+"
     ],
     "source_url": "https://colesbarchicago.com/shows/marc-joseph-the-palm-electric-rat-johnson-sweets-january-19-2027-814087",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "whistler-2027-01-19-relax-attack-jazz-series-jared-bufe-trio",
@@ -1025,9 +1014,11 @@
     "timezone": "America/Chicago",
     "type": "music",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Tuesday"
+    ],
     "source_url": "https://whistlerchicago.com/events/relax-attack-whisjam-dec26-dga2b-wb4ag-6c7df",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
     "id": "whistler-2027-01-20-relax-attack-jazz-series-rempis-daisy-duo",
@@ -1041,9 +1032,11 @@
     "timezone": "America/Chicago",
     "type": "music",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Wednesday"
+    ],
     "source_url": "https://whistlerchicago.com/events/relax-attack-whisjam-dec26-3pry9-t6gxy-lzsjy-2zblc",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
     "id": "coles-2027-01-22-privilege-of-the-manafariac-procreation-featuring-nefariac-rotting-signal-dj-andy-ortmann",
@@ -1058,11 +1051,11 @@
     "type": "music",
     "price": "$12.68",
     "tags": [
-      "live music",
-      "dj"
+      "21+",
+      "DJ"
     ],
-    "source_url": "https://colesbarchicago.com/shows/privilege-of-the-manafariac-procreation-nefariac-rotting-signal-dj-andy-ortmann-january-22-2027-805934",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "source_url": "https://colesbarchicago.com/shows/privilege-of-the-manafariac-procreation-featuring-nefariac-rotting-signal-dj-andy-ortmann-january-22-2027-805934",
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "coles-2027-01-23-artestella-life-in-real-time-p-ng",
@@ -1077,10 +1070,10 @@
     "type": "music",
     "price": "$15.77",
     "tags": [
-      "live music"
+      "21+"
     ],
     "source_url": "https://colesbarchicago.com/shows/artestella-life-in-real-time-peng-january-23-2027-801678",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "coles-2027-01-25-missspoken",
@@ -1094,9 +1087,11 @@
     "timezone": "America/Chicago",
     "type": "other",
     "price": null,
-    "tags": [],
+    "tags": [
+      "21+"
+    ],
     "source_url": "https://colesbarchicago.com/shows/missspoken-january-25-2027-796225",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "whistler-2027-01-26-relax-attack-jazz-series-max-brown-quartet",
@@ -1110,9 +1105,11 @@
     "timezone": "America/Chicago",
     "type": "music",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Tuesday"
+    ],
     "source_url": "https://whistlerchicago.com/events/relax-attack-whisjam-dec26-dga2b-wb4ag-6c7df-l6ka2",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
     "id": "whistler-2027-01-27-relax-attack-jazz-series-aaron-krings-quartet",
@@ -1126,9 +1123,11 @@
     "timezone": "America/Chicago",
     "type": "music",
     "price": null,
-    "tags": [],
+    "tags": [
+      "Wednesday"
+    ],
     "source_url": "https://whistlerchicago.com/events/relax-attack-whisjam-dec26-3pry9-t6gxy-lzsjy-2zblc-552sp",
-    "scraped_at": "2026-12-16T09:08:52Z"
+    "scraped_at": "2026-12-17T01:19:16Z"
   },
   {
     "id": "coles-2027-01-29-privilege-of-the-manafariac-electronic-rock-roll-featuring-nefariac-margaret-doll-rod-dj-todd-killings",
@@ -1143,11 +1142,11 @@
     "type": "music",
     "price": "$12.68",
     "tags": [
-      "live music",
-      "dj"
+      "21+",
+      "DJ"
     ],
     "source_url": "https://colesbarchicago.com/shows/privilege-of-the-manafariac-electronic-rock-roll-featuring-nefariac-margaret-doll-rod-dj-todd-killings-january-29-2027-805938",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   },
   {
     "id": "coles-2027-01-30-atheena-yolk-bugoff",
@@ -1162,9 +1161,9 @@
     "type": "music",
     "price": "$15.77",
     "tags": [
-      "live music"
+      "21+"
     ],
     "source_url": "https://colesbarchicago.com/shows/atheena-yolk-bugoff-january-30-2027-814086",
-    "scraped_at": "2026-12-16T09:08:31Z"
+    "scraped_at": "2026-12-17T01:19:54Z"
   }
 ]
